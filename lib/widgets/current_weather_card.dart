@@ -18,10 +18,10 @@ class CurrentWeatherCard extends StatelessWidget {
       padding: const EdgeInsets.all(24),
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(24),
-        gradient: LinearGradient(
+        gradient: const LinearGradient(
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
-          colors: [scheme.primary, scheme.primaryContainer],
+          colors: [Color(0xFF3B82F6), Color(0xFF1E3A8A)],
         ),
       ),
       child: Column(
